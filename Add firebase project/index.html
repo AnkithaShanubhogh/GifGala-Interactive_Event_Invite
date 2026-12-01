@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GIF Gala | You're Invited!</title>
+
+    <!-- Connect the CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript -->
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Hero section -->
+        <header class="hero">
+            <span class="tag">✨ YOU'RE INVITED ✨</span>
+
+            <h1>GIF <span>GALA</span></h1>
+
+            <p class="hero-text">
+                Where Memes Come to Life!
+            </p>
+
+            <div class="event-date">
+                🎉 February 21, 2027
+            </div>
+        </header>
+
+
+        <!-- Event information -->
+        <section class="invite-card">
+
+            <h2>🎭 About the GIF Gala</h2>
+
+            <p>
+                Get ready for a night full of laughter, creativity
+                and unforgettable moments!
+
+                Dress up as your favorite GIF or meme and join us
+                for a celebration of internet culture.
+            </p>
+
+            <div class="event-details">
+                <div class="detail">
+                    <span>🎨</span>
+                    <p>Creative Costumes</p>
+                </div>
+
+                <div class="detail">
+                    <span>😂</span>
+                    <p>Meme Moments</p>
+                </div>
+
+                <div class="detail">
+                    <span>🎊</span>
+                    <p>Unlimited Fun</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- RSVP section -->
+        <section class="rsvp-card">
+
+            <h2>💌 RSVP NOW</h2>
+
+            <p class="subtitle">
+                We would love to have you at our party!
+            </p>
+
+            <form id="rsvp-form">
+
+                <label for="email">Your Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="attendance">Will you be joining us?</label>
+
+                <select id="attendance" required>
+                    <option value="">Select an option</option>
+                    <option value="yes">Yes! Count me in 🎉</option>
+                    <option value="no">Sorry, can't make it 😔</option>
+                </select>
+
+                <div id="message-field" style="display:none;">
+
+                    <label for="message">Leave us a message 💬</label>
+
+                    <textarea
+                        id="message"
+                        placeholder="Write something fun..."
+                        rows="4"
+                    ></textarea>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send My RSVP ✨
+                </button>
+
+            </form>
+
+            <p id="confirmation-message"></p>
+
+        </section>
+
+
+        <!-- Guest messages -->
+        <section class="guest-section">
+
+            <h2>💬 Guest Wall</h2>
+
+            <p>See what everyone has to say!</p>
+
+            <button type="button" id="show-list" class="show-btn">
+                Show Messages
+            </button>
+
+            <div class="messages" style="display:none;"></div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            Made with 💜 and lots of memes!
+            <p>GIF Gala © 2027</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

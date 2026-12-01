@@ -1,0 +1,369 @@
+
+/* =================================
+   1. GENERAL PAGE STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #1e1045,
+        #522b83,
+        #a04483
+    );
+
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 35px 18px;
+}
+
+
+/* =================================
+   2. MAIN CONTAINER
+================================= */
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.tag {
+    display: inline-block;
+
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+
+    padding: 10px 20px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 10vw, 90px);
+    font-weight: 900;
+    margin-top: 20px;
+    letter-spacing: 5px;
+}
+
+.hero h1 span {
+    color: #ffb4d9;
+}
+
+.hero-text {
+    font-size: 23px;
+    margin-top: 10px;
+    color: #f4dfff;
+}
+
+.event-date {
+    display: inline-block;
+
+    margin-top: 25px;
+    padding: 12px 25px;
+
+    background: #ffb84d;
+    color: #35164e;
+
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   4. INVITATION CARD
+================================= */
+
+.invite-card,
+.rsvp-card,
+.guest-section {
+    background: #ffffff;
+    color: #34204f;
+
+    padding: 35px;
+    border-radius: 22px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.invite-card h2,
+.rsvp-card h2,
+.guest-section h2 {
+    font-size: 26px;
+    margin-bottom: 18px;
+    color: #582a83;
+}
+
+.invite-card > p,
+.guest-section > p {
+    line-height: 1.8;
+    color: #655675;
+    font-size: 16px;
+}
+
+
+/* =================================
+   5. EVENT DETAILS
+================================= */
+
+.event-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+.detail {
+    flex: 1;
+    text-align: center;
+
+    background: #f6edff;
+    padding: 20px 10px;
+
+    border-radius: 15px;
+}
+
+.detail span {
+    font-size: 30px;
+}
+
+.detail p {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =================================
+   6. RSVP FORM
+================================= */
+
+.subtitle {
+    color: #8a7b99;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+form label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 15px;
+    border: 2px solid #eadcf7;
+
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-family: inherit;
+
+    background: #fcfaff;
+    color: #34204f;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #a34ee5;
+    box-shadow: 0 0 0 3px rgba(163,78,229,0.12);
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* =================================
+   7. SUBMIT BUTTON
+================================= */
+
+.submit-btn {
+    margin-top: 15px;
+
+    padding: 16px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        90deg,
+        #8b3edb,
+        #e34e9a
+    );
+
+    color: white;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139,62,219,0.3);
+}
+
+
+/* =================================
+   8. CONFIRMATION MESSAGE
+================================= */
+
+#confirmation-message {
+    display: none;
+
+    margin-top: 22px;
+    padding: 18px;
+
+    border-radius: 12px;
+
+    background: #f1e7ff;
+    color: #6429a0;
+
+    font-weight: 600;
+    text-align: center;
+}
+
+
+/* =================================
+   9. GUEST WALL
+================================= */
+
+.guest-section {
+    text-align: center;
+}
+
+.show-btn {
+    margin-top: 20px;
+
+    padding: 13px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #ffb84d;
+    color: #35164e;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.show-btn:hover {
+    background: #ffca78;
+    transform: scale(1.04);
+}
+
+.messages {
+    margin-top: 25px;
+    text-align: left;
+
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message-item {
+    background: #f6edff;
+    padding: 18px;
+    border-radius: 12px;
+
+    border-left: 5px solid #a34ee5;
+
+    overflow-wrap: anywhere;
+}
+
+.message-item p {
+    margin: 6px 0;
+    color: #514064;
+}
+
+
+/* =================================
+   10. FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+
+    color: #f3dfff;
+    font-size: 14px;
+}
+
+footer p {
+    margin-top: 8px;
+    opacity: 0.7;
+}
+
+
+/* =================================
+   11. MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 12px;
+    }
+
+    .hero {
+        padding: 40px 10px;
+    }
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+    .invite-card,
+    .rsvp-card,
+    .guest-section {
+        padding: 23px;
+    }
+
+    .event-details {
+        flex-direction: column;
+    }
+
+    .detail {
+        padding: 15px;
+    }
+
+}
